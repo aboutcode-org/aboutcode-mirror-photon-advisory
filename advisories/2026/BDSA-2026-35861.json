@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "@context": "https://openvex.dev/ns/v0.2.0",
+    "@id": "https://packages.broadcom.com/photon/photon_cve_metadata/cve/2026/BDSA-2026-35861",
+    "author": "VMware Photon OS",
+    "timestamp": "2026-12-01T05:09:07.842576",
+    "version": 1
+  },
+  "statements": [
+    {
+      "vulnerability": {
+        "@id": "https://nvd.nist.gov/vuln/detail/BDSA-2026-35861",
+        "name": "BDSA-2026-35861"
+      },
+      "products": [
+        {
+          "@id": "pkg:rpm/photon/python3-urllib3?arch=x86_64&photon=ph5"
+        },
+        {
+          "@id": "pkg:rpm/photon/python3-urllib3?arch=aarch64&photon=ph5"
+        }
+      ],
+      "status": "under_investigation"
+    }
+  ]
+}
