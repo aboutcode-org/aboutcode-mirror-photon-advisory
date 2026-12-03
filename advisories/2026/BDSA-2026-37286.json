@@ -3,7 +3,7 @@
     "@context": "https://openvex.dev/ns/v0.2.0",
     "@id": "https://packages.broadcom.com/photon/photon_cve_metadata/cve/2026/BDSA-2026-37286",
     "author": "VMware Photon OS",
-    "timestamp": "2026-12-01T05:09:02.449190",
+    "timestamp": "2026-12-02T05:08:59.097465",
     "version": 1
   },
   "statements": [
