@@ -3,7 +3,7 @@
     "@context": "https://openvex.dev/ns/v0.2.0",
     "@id": "https://packages.broadcom.com/photon/photon_cve_metadata/cve/2026/BDSA-2026-35861",
     "author": "VMware Photon OS",
-    "timestamp": "2026-12-02T05:09:04.463890",
+    "timestamp": "2026-12-03T05:09:04.151438",
     "version": 1
   },
   "statements": [
@@ -14,13 +14,15 @@
       },
       "products": [
         {
-          "@id": "pkg:rpm/photon/python3-urllib3?arch=x86_64&photon=ph5"
+          "@id": "pkg:rpm/photon/python3-urllib3@2.8.0-1.ph5?arch=x86_64&photon=ph5"
         },
         {
-          "@id": "pkg:rpm/photon/python3-urllib3?arch=aarch64&photon=ph5"
+          "@id": "pkg:rpm/photon/python3-urllib3@2.8.0-1.ph5?arch=aarch64&photon=ph5"
         }
       ],
-      "status": "under_investigation"
+      "status": "not_affected",
+      "timestamp": "2026-10-27",
+      "status_notes": "Fixed"
     }
   ]
 }
