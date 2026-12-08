@@ -3,7 +3,7 @@
     "@context": "https://openvex.dev/ns/v0.2.0",
     "@id": "https://packages.broadcom.com/photon/photon_cve_metadata/cve/2017/BDSA-2017-0457",
     "author": "VMware Photon OS",
-    "timestamp": "2026-12-06T05:08:58.587246",
+    "timestamp": "2026-12-07T05:08:56.211136",
     "version": 1
   },
   "statements": [
