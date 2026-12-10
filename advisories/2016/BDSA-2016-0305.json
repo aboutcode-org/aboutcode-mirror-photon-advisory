@@ -3,7 +3,7 @@
     "@context": "https://openvex.dev/ns/v0.2.0",
     "@id": "https://packages.broadcom.com/photon/photon_cve_metadata/cve/2016/BDSA-2016-0305",
     "author": "VMware Photon OS",
-    "timestamp": "2026-12-08T05:08:54.273456",
+    "timestamp": "2026-12-09T05:08:53.270002",
     "version": 1
   },
   "statements": [
@@ -39,7 +39,7 @@
         }
       ],
       "status": "under_investigation",
-      "status_notes": "There is no any associated CVE for this."
+      "status_notes": "There is no any associated CVE for this.; As per VCF SCOPE policy, we only fix CVSS > 7 in this release"
     }
   ]
 }
