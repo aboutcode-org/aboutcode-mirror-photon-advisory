@@ -3,7 +3,7 @@
     "@context": "https://openvex.dev/ns/v0.2.0",
     "@id": "https://packages.broadcom.com/photon/photon_cve_metadata/cve/2026/BDSA-2026-44105",
     "author": "VMware Photon OS",
-    "timestamp": "2026-12-12T05:09:57.777459",
+    "timestamp": "2026-12-17T05:09:47.976107",
     "version": 1
   },
   "statements": [
@@ -13,6 +13,24 @@
         "name": "BDSA-2026-44105"
       },
       "products": [
+        {
+          "@id": "pkg:rpm/photon/krb5?arch=x86_64&photon=ph4"
+        },
+        {
+          "@id": "pkg:rpm/photon/krb5?arch=aarch64&photon=ph4"
+        },
+        {
+          "@id": "pkg:rpm/photon/krb5-devel?arch=x86_64&photon=ph4"
+        },
+        {
+          "@id": "pkg:rpm/photon/krb5-devel?arch=aarch64&photon=ph4"
+        },
+        {
+          "@id": "pkg:rpm/photon/krb5-lang?arch=x86_64&photon=ph4"
+        },
+        {
+          "@id": "pkg:rpm/photon/krb5-lang?arch=aarch64&photon=ph4"
+        },
         {
           "@id": "pkg:rpm/photon/krb5?arch=x86_64&photon=ph5"
         },
