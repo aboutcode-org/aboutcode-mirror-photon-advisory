@@ -3,7 +3,7 @@
     "@context": "https://openvex.dev/ns/v0.2.0",
     "@id": "https://packages.broadcom.com/photon/photon_cve_metadata/cve/2026/BDSA-2026-36749",
     "author": "VMware Photon OS",
-    "timestamp": "2026-12-18T05:09:44.251594",
+    "timestamp": "2026-12-21T05:09:43.571535",
     "version": 1
   },
   "statements": [
@@ -37,7 +37,8 @@
           "@id": "pkg:rpm/photon/go?arch=aarch64&photon=ph4"
         }
       ],
-      "status": "under_investigation"
+      "status": "under_investigation",
+      "status_notes": "As per VCF SCOPE policy, we will not fix Blackduck issues."
     }
   ]
 }
