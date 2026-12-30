@@ -3,7 +3,7 @@
     "@context": "https://openvex.dev/ns/v0.2.0",
     "@id": "https://packages.broadcom.com/photon/photon_cve_metadata/cve/2018/BDSA-2018-4998",
     "author": "VMware Photon OS",
-    "timestamp": "2026-12-22T05:09:51.512820",
+    "timestamp": "2026-12-29T05:09:41.140461",
     "version": 1
   },
   "statements": [
@@ -14,25 +14,26 @@
       },
       "products": [
         {
-          "@id": "pkg:rpm/photon/glib?arch=x86_64&photon=ph5"
+          "@id": "pkg:rpm/photon/glib@2.89.2-2.ph5?arch=x86_64&photon=ph5"
         },
         {
-          "@id": "pkg:rpm/photon/glib?arch=aarch64&photon=ph5"
+          "@id": "pkg:rpm/photon/glib@2.89.2-2.ph5?arch=aarch64&photon=ph5"
         },
         {
-          "@id": "pkg:rpm/photon/glib-devel?arch=x86_64&photon=ph5"
+          "@id": "pkg:rpm/photon/glib-devel@2.89.2-2.ph5?arch=x86_64&photon=ph5"
         },
         {
-          "@id": "pkg:rpm/photon/glib-devel?arch=aarch64&photon=ph5"
+          "@id": "pkg:rpm/photon/glib-devel@2.89.2-2.ph5?arch=aarch64&photon=ph5"
         },
         {
-          "@id": "pkg:rpm/photon/glib-schemas?arch=x86_64&photon=ph5"
+          "@id": "pkg:rpm/photon/glib-schemas@2.89.2-2.ph5?arch=x86_64&photon=ph5"
         },
         {
-          "@id": "pkg:rpm/photon/glib-schemas?arch=aarch64&photon=ph5"
+          "@id": "pkg:rpm/photon/glib-schemas@2.89.2-2.ph5?arch=aarch64&photon=ph5"
         }
       ],
-      "status": "under_investigation",
+      "status": "not_affected",
+      "timestamp": "2026-08-17",
       "status_notes": "Fixed"
     }
   ]

@@ -3,7 +3,7 @@
     "@context": "https://openvex.dev/ns/v0.2.0",
     "@id": "https://packages.broadcom.com/photon/photon_cve_metadata/cve/2021/BDSA-2021-3549",
     "author": "VMware Photon OS",
-    "timestamp": "2026-12-22T05:09:46.134810",
+    "timestamp": "2026-12-29T05:09:35.101834",
     "version": 1
   },
   "statements": [
@@ -33,7 +33,7 @@
         }
       ],
       "status": "under_investigation",
-      "status_notes": "Closing this as we have no plan to fix this as its low priority; As per VCF policy we wont fix P2 CVEs on VCF 9.x release"
+      "status_notes": "Closing this as we have no plan to fix this as its low priority; reopened by score sync: CVSS 8.8"
     }
   ]
 }

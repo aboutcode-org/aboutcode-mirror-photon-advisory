@@ -3,7 +3,7 @@
     "@context": "https://openvex.dev/ns/v0.2.0",
     "@id": "https://packages.broadcom.com/photon/photon_cve_metadata/cve/2026/BDSA-2026-8796",
     "author": "VMware Photon OS",
-    "timestamp": "2026-12-22T05:09:51.537259",
+    "timestamp": "2026-12-29T05:09:41.168041",
     "version": 1
   },
   "statements": [
@@ -80,7 +80,8 @@
           "@id": "pkg:rpm/photon/linux-esx-docs?arch=aarch64&photon=ph5"
         }
       ],
-      "status": "under_investigation"
+      "status": "not_affected",
+      "status_notes": "Not affected, confirmed with Claude Sonnet 5.5 - BDSA-2026-8796 describes a race in sco_sock_connect() in the Bluetooth SCO socket code. \"# CONFIG_BT is not set\" in /boot/config-6.12.123-4.ph5 from t"
     }
   ]
 }
